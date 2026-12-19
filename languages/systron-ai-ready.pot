@@ -1,0 +1,1191 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Systron AI Ready 2.0.7\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: systron-ai-ready\n"
+
+#: includes/admin.php:40
+msgid "%1$d of %2$d checks to review"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "%s words"
+msgstr ""
+
+#: includes/audit.php:15
+msgid "(empty href)"
+msgstr ""
+
+#: includes/audit.php:27
+msgid "A noindex or none directive was detected in the response."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "A nonempty HTML title was found."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "A nonempty meta description was found."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "A recognized SEO plugin is active; Systron schema output is suppressed to reduce duplication."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "A snippet-blocking directive was detected in the response."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "AI citations are not guaranteed. Google does not require llms.txt or special AI schema."
+msgstr ""
+
+#: includes/admin.php:41
+msgid "AI request analytics"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "AI search crawlers"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "AI training and model usage controls"
+msgstr ""
+
+#: includes/admin.php:29 includes/admin.php:39
+msgid "Action:"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Actions"
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Add a clear visible main heading in the theme or page content where appropriate."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Add a descriptive page title using your theme or SEO plugin."
+msgstr ""
+
+#: includes/content.php:8
+msgid "Add the shortcode [systron_ai_faq] in the content to display these answers publicly. Save the post to refresh the checks below."
+msgstr ""
+
+#: includes/admin.php:40
+msgid "All saved-content checks passed"
+msgstr ""
+
+#: includes/admin.php:26
+msgid "All scored checks passed; some unverified"
+msgstr ""
+
+#: includes/audit.php:27
+msgid "An H1 tag was detected."
+msgstr ""
+
+#: includes/admin.php:15 includes/admin.php:32
+msgid "Analytics"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Answer cue detected"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Answer-oriented heading or displayed FAQ shortcode"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Audit URL"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Author display name available"
+msgstr ""
+
+#: includes/admin.php:21
+msgid "Awaiting audit"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Block (unless explicit rules exist)"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "BlogPosting schema"
+msgstr ""
+
+#: includes/audit.php:48
+msgid "Broad root block check only; path-specific rules and CDN restrictions need manual review."
+msgstr ""
+
+#: includes/audit.php:26
+msgid "Canonical"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Check"
+msgstr ""
+
+#: includes/audit.php:35
+msgid "Check the public URL, redirects, firewall and loopback access; then rerun the audit. Unknown checks are not counted in the score."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Check the sitemap URL and XML root, SEO plugin sitemap settings and redirects; submit a valid sitemap to webmaster tools."
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Clear audit history"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Collection disabled"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Collection enabled"
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Compare the configured policy with live robots.txt; existing explicit rules and physical files take precedence."
+msgstr ""
+
+#: includes/audit.php:25
+msgid "Complete HTML head or HTML parser unavailable."
+msgstr ""
+
+#: includes/audit.php:28
+msgid "Complete HTML head unavailable; result not verified."
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Configure"
+msgstr ""
+
+#: includes/audit.php:16
+msgid "Configure one canonical URL through your SEO plugin or theme. Do not add a second provider."
+msgstr ""
+
+#: includes/audit.php:19
+msgid "Conflicting canonical tags (%1$d): %2$s"
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Consider relevant structured data from one provider only; validate it and match visible content."
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Content"
+msgstr ""
+
+#: includes/admin.php:15
+msgid "Content review"
+msgstr ""
+
+#: includes/admin.php:29
+msgid "Continue reviewing individual pages, search indexing, crawler access, and editorial quality. A perfect technical score does not guarantee AI citations."
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Counts are unverified user-agent and referrer matches, not unique visitors or citations. CDN and page-cache hits may not reach PHP. Referrer suppression can undercount visits."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Crawler policies"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Crawler requests"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Date UTC"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Delete all analytics"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Details"
+msgstr ""
+
+#: includes/admin.php:15
+msgid "Developed by Systron Micronix Pvt. Ltd."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Discovery"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Discovery output"
+msgstr ""
+
+#: includes/admin.php:15
+msgid "Discovery, editorial quality and AI search readiness — without external services."
+msgstr ""
+
+#: includes/audit.php:19
+msgid "Duplicate equivalent canonical tags (%1$d): %2$s"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Edit"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Editorial review"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Eligible for configured discovery"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Enable llms-full.txt (public full-text copies)"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Enable llms.txt"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Enable per-post Markdown endpoints (public copies)"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Enable schema only when it matches visible content and no other provider already supplies it."
+msgstr ""
+
+#: includes/admin.php:22
+msgid "Excellent result"
+msgstr ""
+
+#: includes/content.php:8
+msgid "Exclude from all AI discovery outputs"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Export CSV"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Export audit CSV"
+msgstr ""
+
+#: includes/content.php:8
+msgid "FAQ builder: one Question | Answer per line (maximum 20)."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "FAQPage schema for displayed plugin FAQs"
+msgstr ""
+
+#: includes/admin.php:30
+msgid "Fail"
+msgstr ""
+
+#: includes/admin.php:27
+msgid "Failed"
+msgstr ""
+
+#: includes/content.php:13
+msgid "Frequently asked questions"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Full text and Markdown use saved post content, not rendered page-builder output. Review for membership restrictions before enabling. Private, password-protected and excluded content is omitted; third-party restrictions may require the inclusion filter."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Getting started"
+msgstr ""
+
+#: includes/admin.php:23
+msgid "Good result"
+msgstr ""
+
+#: includes/audit.php:26
+msgid "H1 heading"
+msgstr ""
+
+#: includes/admin.php:31
+msgid "High"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Homepage Organization schema"
+msgstr ""
+
+#: includes/audit.php:51
+msgid "Homepage response"
+msgstr ""
+
+#: includes/audit.php:28 includes/audit.php:36
+msgid "Homepage: "
+msgstr ""
+
+#: includes/audit.php:37
+msgid "If snippets are intended, review nosnippet, max-snippet and X-Robots-Tag settings. Respect deliberate restrictions."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "If the page is intended for search, review WordPress visibility, SEO noindex settings and X-Robots-Tag headers."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "If this site should be public, uncheck Discourage search engines in Settings > Reading. Leave private or staging sites restricted."
+msgstr ""
+
+#: includes/audit.php:26
+msgid "Index directives"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Inherit public wildcard rules"
+msgstr ""
+
+#: includes/audit.php:25
+msgid "Inspect the full page source and verify canonical output manually."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Inspect the page source for missing, duplicate or conflicting canonical tags. Keep one intended URL."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Inspect the public URL for redirects, errors or access restrictions."
+msgstr ""
+
+#: includes/admin.php:27
+msgid "Internal technical heuristic, not an AI visibility or search ranking score."
+msgstr ""
+
+#: includes/audit.php:18
+msgid "Invalid or relative canonical URL (%1$d tags): %2$s"
+msgstr ""
+
+#: includes/audit.php:27
+msgid "JSON-LD marker detected; validity not tested."
+msgstr ""
+
+#: includes/audit.php:26
+msgid "JSON-LD presence"
+msgstr ""
+
+#: includes/audit.php:19
+msgid "Keep one intended canonical URL. Identify the duplicate theme, SEO plugin or custom hook; do not disable canonical output blindly."
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Latest 100 daily source rows; CSV includes up to 20,000 retained rows."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Leave unchanged"
+msgstr ""
+
+#: includes/audit.php:48
+msgid "Live robots.txt may conflict with the configured policy or preserve an existing rule."
+msgstr ""
+
+#: includes/audit.php:48
+msgid "Live robots.txt was not available for inspection."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Local aggregate request counts; no tracking scripts."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Local analytics"
+msgstr ""
+
+#: includes/admin.php:31
+msgid "Low"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Makes administrator-initiated HTTP requests to this site only. Redirects, private-network addresses, firewalls or loopback failures may produce unknown results. Score excludes unknown checks."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Maximum discovery links (1–200)"
+msgstr ""
+
+#: includes/admin.php:31
+msgid "Medium"
+msgstr ""
+
+#: includes/audit.php:26
+msgid "Meta description"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Modified: %s"
+msgstr ""
+
+#: includes/admin.php:24
+msgid "Needs improvement"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Next"
+msgstr ""
+
+#: includes/audit.php:27
+msgid "No H1 tag detected in the fetched HTML."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "No JSON-LD marker detected."
+msgstr ""
+
+#: includes/admin.php:40
+msgid "No answer cue detected"
+msgstr ""
+
+#: includes/audit.php:16
+msgid "No canonical link found in the HTML head."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "No cookies, IP addresses, raw user agents, referrer URLs or third-party transmission. Only daily source counters are stored."
+msgstr ""
+
+#: includes/admin.php:29
+msgid "No issues reported by this audit."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "No nonempty HTML title detected."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "No nonempty meta description detected."
+msgstr ""
+
+#: includes/admin.php:21
+msgid "No scored checks"
+msgstr ""
+
+#: includes/admin.php:27
+msgid "No site audit yet"
+msgstr ""
+
+#: includes/audit.php:27
+msgid "No supported noindex directive detected. This does not prove indexing."
+msgstr ""
+
+#: includes/audit.php:27
+msgid "No supported snippet-blocking directive detected."
+msgstr ""
+
+#: includes/audit.php:53
+msgid "Not eligible for configured discovery."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Official profile URLs (one per line)"
+msgstr ""
+
+#: includes/audit.php:20
+msgid "One absolute canonical URL: %s"
+msgstr ""
+
+#: includes/audit.php:5
+msgid "Only this site can be checked."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Open llms.txt"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Opt in to aggregate AI crawler and referral counts"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Organization description"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Organization name"
+msgstr ""
+
+#: includes/admin.php:15
+msgid "Overview"
+msgstr ""
+
+#: includes/admin.php:30
+msgid "Pass"
+msgstr ""
+
+#: includes/content.php:8
+msgid "Pass: "
+msgstr ""
+
+#: includes/admin.php:27
+msgid "Passed"
+msgstr ""
+
+#: includes/admin.php:10 includes/admin.php:11
+msgid "Permission denied."
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Physical robots.txt and CDN rules take precedence. Existing explicit rules are preserved. Robots.txt is not access control."
+msgstr ""
+
+#: includes/admin.php:15
+msgid "Plugin sections"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Previous"
+msgstr ""
+
+#: includes/content.php:8
+msgid "Prioritize this content"
+msgstr ""
+
+#: includes/admin.php:29
+msgid "Prioritized by importance, then result. Verify intentional restrictions before making changes."
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Priority"
+msgstr ""
+
+#: includes/audit.php:38 includes/audit.php:53
+msgid "Public URL / discovery link"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Public content types"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Recommendations above refer to the latest individual URL audit; the score ring shows the latest site audit."
+msgstr ""
+
+#: includes/admin.php:29
+msgid "Recommended actions"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Referral requests"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Requests"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Result"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Retention (7–365 days)"
+msgstr ""
+
+#: includes/admin.php:27 includes/admin.php:30
+msgid "Review"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Review crawler policies, live robots.txt and the XML sitemap."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Review live robots.txt and CDN rules for this crawler. Change access only if it matches your intended search policy."
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Review published content in batches of 25. Saved text checks are advisory, not ranking factors. Short pages, older evergreen articles, and intentional exclusions may be appropriate. Use the live URL audit for actual metadata, index directives and link status."
+msgstr ""
+
+#: includes/audit.php:39
+msgid "Review the finding and the related theme, SEO or server settings before making changes."
+msgstr ""
+
+#: includes/content.php:8
+msgid "Review: "
+msgstr ""
+
+#: includes/content.php:11
+msgid "Reviewed in the last 365 days (modified date proxy)"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Run a technical audit and review content in batches."
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Run site audit"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Saved content has subheadings"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Saved content metrics"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Saved plugin FAQs with shortcode: %d"
+msgstr ""
+
+#: includes/audit.php:53
+msgid "Selected content"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Set the site identity and choose which public content types to include."
+msgstr ""
+
+#: includes/admin.php:5 includes/admin.php:15
+msgid "Settings"
+msgstr ""
+
+#: includes/audit.php:48
+msgid "Settings > Reading: search engine visibility."
+msgstr ""
+
+#: includes/admin.php:25
+msgid "Significant issues"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Site-wide editorial review"
+msgstr ""
+
+#: includes/audit.php:26
+msgid "Snippet directives"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Source"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Substantive saved text (150-word editorial heuristic, not a ranking factor)"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Summary or excerpt provided"
+msgstr ""
+
+#: includes/content.php:5
+msgid "Systron AI Ready"
+msgstr ""
+
+#: includes/admin.php:15
+msgid "Technical audit"
+msgstr ""
+
+#: includes/admin.php:27
+msgid "Technical readiness"
+msgstr ""
+
+#: includes/admin.php:39
+msgid "Technical readiness audit"
+msgstr ""
+
+#: includes/audit.php:34
+msgid "This item is outside configured discovery. Review post visibility, content types, noindex and exclusions only if inclusion is intended."
+msgstr ""
+
+#: includes/audit.php:26
+msgid "Title"
+msgstr ""
+
+#: includes/content.php:11
+msgid "Title provided"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Type"
+msgstr ""
+
+#: includes/admin.php:30 includes/admin.php:40
+msgid "Unknown"
+msgstr ""
+
+#: includes/admin.php:27
+msgid "Unknown checks are excluded from scoring. Review unverified results before relying on this score."
+msgstr ""
+
+#: includes/admin.php:40
+msgid "Untitled"
+msgstr ""
+
+#: includes/admin.php:27
+msgid "Unverified"
+msgstr ""
+
+#: includes/audit.php:18
+msgid "Use one absolute HTTP or HTTPS canonical URL without credentials or fragments. Check your theme and SEO plugin."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "Validate actual pages with your SEO plugin and search-engine webmaster tools."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Verify llms.txt is enabled, returns plain text with a heading, and is not overridden by a physical file or cache. Save permalinks if needed."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Verify that robots.txt is accessible and contains the intended crawler rules. Check physical files and CDN overrides."
+msgstr ""
+
+#: includes/admin.php:32
+msgid "View analytics"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "View technical audit"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Website entity and structured data"
+msgstr ""
+
+#: includes/audit.php:38 includes/audit.php:48
+msgid "WordPress public visibility"
+msgstr ""
+
+#: includes/admin.php:15
+msgid "WordPress search engine visibility is disabled. Discovery output is suppressed."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "Write a unique, accurate meta description in your SEO plugin."
+msgstr ""
+
+#: includes/audit.php:38 includes/audit.php:49
+msgid "XML sitemap response"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "eligible links in current discovery list"
+msgstr ""
+
+#: includes/admin.php:27
+msgid "out of 100"
+msgstr ""
+
+#: includes/admin.php:40
+msgid "published items"
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Active theme:"
+msgstr ""
+
+#: includes/audit.php:66
+msgid "Alternate markup inspection could not be completed."
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Change from previous audit: %s points"
+msgstr ""
+
+#: includes/audit.php:38
+msgid "Check for a Markdown heading such as # Site Name. Do not replace a third-party file before identifying its provider."
+msgstr ""
+
+#: includes/audit.php:32
+msgid "Check the public endpoint, SEO plugin discovery settings, permalinks, server files and caches. Use one generator only."
+msgstr ""
+
+#: includes/audit.php:87
+msgid "Check the theme or page builder for a visible main heading. Some themes only expose H2 or lower; use an appropriate heading block or supported template option. Do not inject a hidden H1. A missing H1 alone is not an indexing failure."
+msgstr ""
+
+#: includes/audit.php:87
+msgid "Complete HTML or required parser unavailable; result not verified."
+msgstr ""
+
+#: includes/admin.php:68
+msgid "Confirm deletion"
+msgstr ""
+
+#: includes/admin.php:12
+msgid "Confirm the deletion before continuing."
+msgstr ""
+
+#: includes/audit.php:79
+msgid "Consider relevant structured data through one provider only. Not every page needs schema; match any markup to visible content."
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Date"
+msgstr ""
+
+#: includes/audit.php:74
+msgid "Detected type labels: %s."
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Discovery settings"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "External generator enabled: %s. Systron llms.txt output is suspended; other settings are retained."
+msgstr ""
+
+#: includes/admin.php:64
+msgid "External"
+msgstr ""
+
+#: includes/admin.php:67
+msgid "Generate llms.txt with Systron (unless a known external generator is active)"
+msgstr ""
+
+#: includes/audit.php:76
+msgid "HTML may be incomplete."
+msgstr ""
+
+#: includes/audit.php:52
+msgid "HTML parser unavailable."
+msgstr ""
+
+#: includes/audit.php:35
+msgid "HTML returned instead of a discovery text file."
+msgstr ""
+
+#: includes/audit.php:30
+msgid "HTTP %1$d | Content type: %2$s | Source (header or file signature): %3$s."
+msgstr ""
+
+#: includes/audit.php:52
+msgid "Inspect structured data manually."
+msgstr ""
+
+#: includes/audit.php:56 includes/audit.php:66 includes/audit.php:76
+msgid "Inspect the full response or use a structured data validator."
+msgstr ""
+
+#: includes/audit.php:73
+msgid "JSON-LD: %1$d parseable object/array block(s), %2$d invalid block(s); Microdata: %3$d typed scope(s); RDFa: %4$d typed marker(s)."
+msgstr ""
+
+#: includes/audit.php:39
+msgid "Markdown heading found but the content type is unexpected."
+msgstr ""
+
+#: includes/audit.php:40
+msgid "Markdown heading found. Basic format check only; link coverage and AI adoption are not verified."
+msgstr ""
+
+#: includes/audit.php:38
+msgid "No Markdown level-one heading found in the inspected text."
+msgstr ""
+
+#: includes/admin.php:37
+msgid "None detected"
+msgstr ""
+
+#: includes/audit.php:30
+msgid "Not supplied"
+msgstr ""
+
+#: includes/admin.php:64
+msgid "OFF"
+msgstr ""
+
+#: includes/admin.php:64
+msgid "ON"
+msgstr ""
+
+#: includes/admin.php:45
+msgid "Open tested URL"
+msgstr ""
+
+#: includes/audit.php:34
+msgid "Optional: configure one llms.txt provider if a discovery file is desired."
+msgstr ""
+
+#: includes/admin.php:42
+msgid "Plugin settings"
+msgstr ""
+
+#: includes/audit.php:34
+msgid "Public discovery file unavailable."
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Readiness history"
+msgstr ""
+
+#: includes/admin.php:41
+msgid "Reading settings"
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Recognized SEO plugins:"
+msgstr ""
+
+#: includes/audit.php:77
+msgid "Repair invalid JSON-LD in the existing theme or SEO plugin. Validate the full structured data and avoid duplicate providers."
+msgstr ""
+
+#: includes/audit.php:33
+msgid "Response could not be verified."
+msgstr ""
+
+#: includes/audit.php:36
+msgid "Response is not valid UTF-8 text."
+msgstr ""
+
+#: includes/admin.php:58
+msgid "Review the AI readiness audit when appropriate"
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Score"
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Scores are comparable only when the plugin version and scored checks are unchanged. Historical records are not recalculated."
+msgstr ""
+
+#: includes/audit.php:56
+msgid "Script inspection could not be completed."
+msgstr ""
+
+#: includes/audit.php:39
+msgid "Serve the file as text/plain or text/markdown."
+msgstr ""
+
+#: includes/audit.php:85
+msgid "Structured data"
+msgstr ""
+
+#: includes/audit.php:75
+msgid "Syntax and presence only; vocabulary, required properties, content accuracy and rich-result eligibility are not validated."
+msgstr ""
+
+#: includes/admin.php:55
+msgid "Systron AI Ready audit"
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Technical readiness score"
+msgstr ""
+
+#: includes/admin.php:33
+msgid "The audit checks the public llms.txt even when Systron generation is off. If a manual file or another generator already supplies it, disable Systron generation. The plugin never overwrites physical files. Automatic detection is limited to known provider settings."
+msgstr ""
+
+#: includes/audit.php:37
+msgid "The file is empty."
+msgstr ""
+
+#: includes/admin.php:58
+msgid "The latest stored AI readiness audit has no flagged checks"
+msgstr ""
+
+#: includes/admin.php:43
+msgid "Themes"
+msgstr ""
+
+#: includes/admin.php:59
+msgid "This optional Site Health item uses the last stored local audit, not live network requests or a search engine ranking test. Intentional restrictions may be appropriate."
+msgstr ""
+
+#: includes/audit.php:31
+msgid "UTF-8 BOM detected and accepted."
+msgstr ""
+
+#: includes/audit.php:26
+msgid "Unknown / manual or third-party file"
+msgstr ""
+
+#: includes/admin.php:53
+msgid "Version"
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Website environment"
+msgstr ""
+
+
+#: includes/admin.php:38
+msgid "Subdirectory installation:"
+msgstr ""
+
+#: includes/admin.php:38
+msgid "Crawler policies are managed in the origin-level robots.txt; this plugin does not modify those rules from a subdirectory. Discovery endpoints remain local to this WordPress site."
+msgstr ""
+
+#: includes/audit.php:129
+msgid "Sitemap XML root detected; URL coverage is not verified."
+msgstr ""
+
+#: includes/audit.php:130
+msgid "Origin-level sitemap found; inclusion of this WordPress directory is unverified."
+msgstr ""
+
+#: includes/audit.php:130
+msgid "Verify that the domain sitemap includes this WordPress sitemap or its public URLs."
+msgstr ""
+
+#: includes/audit.php:139
+msgid "Crawler rules could not be verified."
+msgstr ""
+
+#: includes/audit.php:140
+msgid "Origin robots.txt check for %s (common rule patterns only; other URLs, encoding and CDN restrictions need manual review)."
+msgstr ""
+
+#: includes/audit.php:141
+msgid "Live origin robots.txt may conflict with the configured policy or preserve an existing rule."
+msgstr ""
+
+#: includes/core.php
+msgid "Systron AI Ready could not finish its storage upgrade. Discovery and analytics are paused. Check database permissions and reload this page."
+msgstr ""
+
+#: includes/admin.php
+msgid "Changes since the previous site audit"
+msgstr ""
+
+#: includes/admin.php
+msgid "Compares matching checks from the latest two site audits made with the same plugin version. Newly added or missing checks are excluded. An unknown result is not evidence of improvement or regression."
+msgstr ""
+
+#: includes/admin.php
+msgid "No status changes among matching checks."
+msgstr ""
+
+#: includes/admin.php
+msgid "Current"
+msgstr ""
+
+#: includes/admin.php:45
+
+#, php-format
+msgid "%1$d of %2$d reported checks verified."
+msgstr ""
+
+#: includes/audit.php:199
+msgid "All reported checks verified"
+msgstr ""
+
+#: includes/admin.php:41 includes/admin.php:42
+msgid "Audit coverage"
+msgstr ""
+
+#: includes/audit.php:199
+msgid "Audit incomplete"
+msgstr ""
+
+#: includes/audit.php:107
+msgid "Check the HTTPS certificate, hostname, expiry, intermediate chain and server CA trust store. Install a trusted certificate or correct the trust configuration, then rerun the audit. Do not disable SSL verification."
+msgstr ""
+
+#: includes/admin.php:46
+msgid "Coverage counts reported checks with pass, review or fail results; it is not the percentage of pages crawled. Unknown checks are excluded from the weighted score."
+msgstr ""
+
+#: includes/admin.php:105
+msgid "Makes administrator-initiated HTTP requests to this site only. Redirects, private-network addresses, firewalls or loopback failures may produce unknown results. Score excludes unknown checks; coverage shows how many reported checks were verified."
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Not rated"
+msgstr ""
+
+#: includes/audit.php:199
+msgid "Partial verification"
+msgstr ""
+
+#: includes/audit.php:199
+msgid "Provisional score"
+msgstr ""
+
+#: includes/admin.php:47
+msgid "Resolve unverified findings and rerun the audit before relying on a readiness assessment."
+msgstr ""
+
+#: includes/admin.php:80
+msgid "Score and coverage"
+msgstr ""
+
+#: includes/admin.php:80
+msgid "Score changes are shown only for consecutive fully verified audits with the same version and check set. Stored scores are retained; incomplete historical audits are labeled using their recorded checks."
+msgstr ""
+
+#: includes/audit.php:199
+msgid "Unable to assess"
+msgstr ""
+
+#: includes/admin.php:49
+
+#, php-format
+msgid "Verified checks only: %d/100 (not a complete readiness assessment)."
+msgstr ""
+
+#: includes/admin.php:51
+msgid "coverage"
+msgstr ""
+
+msgid "Another storage upgrade is running, or a previous request was interrupted. Retry after it finishes. Abandoned locks become eligible for recovery after one hour."
+msgstr ""
+
+msgid "Could not acquire the database upgrade lock."
+msgstr ""
+
+msgid "The stored upgrade lock has an unexpected format. Ask your database administrator to inspect it."
+msgstr ""
+
+msgid "Could not inspect the legacy analytics table."
+msgstr ""
+
+msgid "Could not rename the legacy analytics table."
+msgstr ""
+
+msgid "Could not merge the legacy analytics records."
+msgstr ""
+
+msgid "Could not remove the already migrated legacy analytics table."
+msgstr ""
+
+msgid "Could not migrate the stored audit history."
+msgstr ""
+
+msgid "Could not migrate post exclusions, priorities or FAQs."
+msgstr ""
+
+msgid "Could not finalize the legacy migration marker."
+msgstr ""
+
+msgid "Could not inspect the analytics table."
+msgstr ""
+
+msgid "Could not create or verify the analytics table."
+msgstr ""
+
+msgid "Could not save the storage schema version."
+msgstr ""
+
+msgid "An unexpected error interrupted storage initialization."
+msgstr ""
+
+msgid "Systron AI Ready storage upgrade is not complete. Discovery and analytics are paused. Reload to retry; do not delete the plugin or its data."
+msgstr ""
+
+msgid "The analytics table exists but its expected columns or primary key could not be verified. Ask your database administrator to inspect it."
+msgstr ""
+
+msgid "Upgrade lock ownership changed before completion. Reload to retry."
+msgstr ""
